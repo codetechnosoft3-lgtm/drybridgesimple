@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dry Fruits Combo Offer</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #f1f2f6;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #111;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+    .page {
+      width: 100%;
+      max-width: 530px;
+      min-height: 100vh;
+      background: #fff;
+      padding: 24px 36px 48px;
+      box-shadow: 0 0 24px rgba(0,0,0,.08);
+      border-radius: 0 0 48px 48px;
+    }
+    .offer {
+      margin: 0 0 30px;
+      padding: 10px 12px;
+      text-align: center;
+      color: #fff;
+      font-size: 30px;
+      line-height: 1.15;
+      font-weight: 900;
+      letter-spacing: .5px;
+      background: linear-gradient(100deg, #ff9900, #ff5b16);
+    }
+    .product-card {
+      padding: 20px 18px 18px;
+      border: 1px solid #f0f0f0;
+      border-radius: 27px;
+      box-shadow: 0 9px 24px rgba(0,0,0,.08);
+      background: #fff;
+    }
+    .product-image-wrap {
+      height: 295px;
+      border-radius: 18px;
+      background: #fafafa;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .product-image {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      line-height: 1.32;
+      font-weight: 800;
+    }
+    .rating {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #888;
+      font-size: 14px;
+      margin: 0 0 22px;
+    }
+    .rating-score {
+      color: #fff;
+      background: #398c4b;
+      border-radius: 5px;
+      padding: 4px 7px;
+      font-weight: 700;
+    }
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 27px;
+    }
+    .price {
+      font-size: 27px;
+      font-weight: 900;
+    }
+    .old-price {
+      color: #999;
+      text-decoration: line-through;
+      font-size: 18px;
+    }
+    .discount {
+      color: #398c4b;
+      font-size: 19px;
+      font-weight: 800;
+    }
+    .order-button {
+      display: block;
+      width: 100%;
+      border: 0;
+      border-radius: 15px;
+      padding: 21px 12px;
+      background: linear-gradient(105deg, #ff9b00, #ff5b16);
+      color: #fff;
+      text-align: center;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 900;
+      box-shadow: 0 8px 18px rgba(255,112,0,.22);
+      cursor: pointer;
+      transition: transform .15s ease, filter .15s ease;
+    }
+    .order-button:hover { filter: brightness(1.04); transform: translateY(-1px); }
+    .welcome {
+      margin: 32px 0 34px;
+      text-align: center;
+      color: #777;
+      font-size: 19px;
+      line-height: 1.4;
+    }
+    .secure {
+      text-align: center;
+      font-size: 16px;
+      color: #111;
+    }
+    .secure span { color: #999; }
+    @media (max-width: 480px) {
+      .page { padding: 18px 16px 36px; border-radius: 0 0 30px 30px; }
+      .offer { font-size: 25px; margin-bottom: 22px; }
+      .product-card { padding: 15px 14px; border-radius: 22px; }
+      .product-image-wrap { height: 260px; }
+      h1 { font-size: 18px; }
+      .price { font-size: 25px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="offer">SPECIAL OFFER</div>
+
+    <section class="product-card">
+      <div class="product-image-wrap">
+        <img class="product-image" src="dry-fruits-combo.jpg"
+             alt="Almonds, cashews, raisins and pistachios">
+      </div>
+
+      <h1>(4KG - 1Kg×4) Dry Fruits Combo Pack of 4 (Almonds, Cashews, Raisins &amp; Pistachios)</h1>
+
+      <div class="rating">
+        <span class="rating-score">4.4 ★</span>
+        <span>(4,320 Ratings)</span>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹279</span>
+        <span class="old-price">₹1999</span>
+        <span class="discount">86% OFF</span>
+      </div>
+
+      <!-- Replace # with your checkout / order form URL -->
+      <a class="order-button" href="#" onclick="alert('Add your checkout URL to the ORDER NOW button.'); return false;">
+        ORDER NOW
+      </a>
+    </section>
+
+    <p class="welcome">Welcome to our Dryfruit and Grocery Store</p>
+    <div class="secure">🔒 Secure Payment by <span>☑</span></div>
+  </main>
+</body>
+</html>
